@@ -1,6 +1,6 @@
 # Navidrome
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/navidrome-1?utm_campaign=navidrome)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/navidrome-4?utm_campaign=navidrome)
 
 ![Navidrome web player](assets/navidrome-ui.png)
 *Screenshot: upstream Navidrome repository (`.github/screenshots/ss-desktop-player.png`), GPL-3.0.*
@@ -51,4 +51,4 @@ Optional upstream knobs (see [Navidrome configuration options](https://www.navid
 
 - One Railway service (`navidrome`) with a volume at `/data`, created by the template. A custom domain is optional.
 - Hobby plan is enough: the binary idles on a few tens of MB of RAM and a fraction of a vCPU; transcoding a track briefly uses more CPU.
-- Healthcheck is `/` (the login page, unauthenticated 200).
+- Healthcheck is `/app/` (the login page, unauthenticated 200).

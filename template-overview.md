@@ -1,6 +1,6 @@
 # Deploy and Host
 
-[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/navidrome-1?utm_campaign=navidrome)
+[![Deploy on Railway](https://railway.app/button.svg)](https://railway.com/deploy/navidrome-4?utm_campaign=navidrome)
 
 ![Navidrome web player](https://raw.githubusercontent.com/INAPP-Mobile/navidrome/main/assets/navidrome-ui.png)
 
