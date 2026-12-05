@@ -35,7 +35,9 @@
 # needs no transcoding.
 #
 # No Docker HEALTHCHECK: the Alpine base has curl, but Railway's external
-# healthcheckPath / (the login page, unauthenticated 200) is the probe.
+# healthcheckPath /app/ (the login page, unauthenticated 200) is the probe.
+# NOTE: "/" 302-redirects to /app/ and Railway's healthcheck does not follow
+# redirects, so "/" as the probe marks a healthy deploy FAILED.
 
 # Navidrome v0.65.0
 FROM docker.io/navidrome/navidrome@sha256:9e53a54af883627d7c4ca54a7a11c804e4b89844544eb715656fa93badce0ce4
