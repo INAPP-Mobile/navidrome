@@ -40,7 +40,7 @@ What gets deployed:
 | Plan | Hobby; one service |
 | Port | Railway's injected `PORT`, mapped onto `ND_PORT` on every boot (default 4533) |
 | Persistence | One Railway volume at `/data` |
-| Healthcheck | `/` (login page, unauthenticated 200) |
+| Healthcheck | `/app/` (login page, unauthenticated 200) |
 
 | Variable | Value | Notes |
 |---|---|---|
